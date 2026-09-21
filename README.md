@@ -4,12 +4,6 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=3F3F3F&background=00000000&center=true&vCenter=true&width=435&lines=Hello!+I'm+Junho;I'm+Studying+Back-End+Engineering;Welcome+to+My+Repository!" />
   </a>
-  <br/><br/>
-  
-  &nbsp;
-  <a href="https://solved.ac/02junho">
-    <img src="http://mazassumnida.wtf/api/mini/generate_badge?boj=02junho" />
-  </a>
 </div>
 
 <br/>
