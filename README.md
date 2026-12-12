@@ -54,7 +54,7 @@
 
 - FAISS 검색과 LLM(Claude Haiku 4.5, Gemini 2.5 Flash)을 결합한 진행도 인식 RAG 설계
 - Baseline 대비 정확도 최대 +22.6%p, 회차별 줄거리 데이터 173개 직접 수집
-- KCC 2026 제1저자 논문 게재
+- KCC 2026 제1저자 논문 게재 ([DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929919))
 
 ### [돈궁합](https://github.com/02junho/afpk_dongunghap)
 재무설계사가 세운 계획과 부부의 지금 목표가 맞는지 따로 묻고, 달라진 곳만 설계사에게 알려 주는 PWA  
