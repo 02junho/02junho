@@ -48,7 +48,7 @@
 - AWS(EC2·RDS·S3)와 Docker, GitHub Actions로 머지 후 약 1분 자동 배포, RDS 비용 약 95% 절감(월 $396 → $21)
 - 확장 이후 [새 저장소](https://github.com/PictureTree/PicTree-Backend)에서 장소 기록·동선·리워드·다이어리 주문 도메인 담당
 
-### PA-RAG
+### [PA-RAG](https://github.com/02junho/pa-rag-kcc2026)
 작품 진행도에 맞춰 스포일러를 판별하는 RAG 연구  
 2026 · 연구 (단독 설계·구현)
 
