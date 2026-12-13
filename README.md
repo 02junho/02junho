@@ -45,7 +45,7 @@
 2026.03 – · Backend
 
 - NestJS·Prisma·MySQL로 지도·동선 API 15개 설계·구현, 동선 저장 구조를 GPS 좌표에서 장소 참조로 바꾸는 마이그레이션
-- AWS(EC2·RDS·S3)와 Docker, GitHub Actions로 머지 후 약 1분 자동 배포, RDS 비용 약 95% 절감(월 $396 → $21)
+- AWS(EC2·RDS·S3)와 Docker, GitHub Actions로 배포·운영, RDS 비용 약 95% 절감(월 $396 → $21)
 - 확장 이후 [새 저장소](https://github.com/PictureTree/PicTree-Backend)에서 장소 기록·동선·리워드·다이어리 주문 도메인 담당
 
 ### [PA-RAG](https://github.com/02junho/pa-rag-kcc2026)
